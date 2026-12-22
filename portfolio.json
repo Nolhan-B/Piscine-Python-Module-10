@@ -1,0 +1,28 @@
+{
+  "section": "42",
+  "title": "Piscine Python",
+  "featured": false,
+  "period": "2026-01/2026-02",
+  "stack": [
+    "Python"
+  ],
+  "tags": [
+    "systemes"
+  ],
+  "fr": {
+    "context": "42",
+    "tagline": "Onze modules intensifs de Python.",
+    "description": "Des bases jusqu'à la programmation orientée objet, au typage et aux outils de l'écosystème.",
+    "highlights": [
+      "Modules 00 à 10"
+    ]
+  },
+  "en": {
+    "context": "42",
+    "tagline": "Eleven intensive Python modules.",
+    "description": "From the basics to object-oriented programming, typing and ecosystem tooling.",
+    "highlights": [
+      "Modules 00 to 10"
+    ]
+  }
+}
